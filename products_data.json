@@ -1,0 +1,82 @@
+[
+  {
+    "id": "milk-1",
+    "name": "Woolworths Full Cream Milk 3L",
+    "barcode": "9300633556150",
+    "brand": "Woolworths",
+    "price": 4.65,
+    "cupPrice": "$1.55 / 1L",
+    "size": "3L",
+    "category": "milk"
+  },
+  {
+    "id": "chocolate-1",
+    "name": "Mars Chocolate Bar with Nougat & Caramel 47g",
+    "barcode": "9300682059015",
+    "brand": "Mars",
+    "price": 2.50,
+    "cupPrice": "$5.32 / 100G",
+    "size": "47g",
+    "category": "chocolate"
+  },
+  {
+    "id": "bread-1",
+    "name": "Wonder White Bread Vitamins & Minerals Sandwich 700g",
+    "barcode": "9310023138705",
+    "brand": "Wonder",
+    "price": 4.50,
+    "cupPrice": "$0.64 / 100G",
+    "size": "700g",
+    "category": "bread"
+  },
+  {
+    "id": "eggs-1",
+    "name": "Sunny Queen 12 Extra Large Free Range Eggs 700g",
+    "barcode": "9310625012786",
+    "brand": "Sunny Queen",
+    "price": 8.80,
+    "cupPrice": "$1.26 / 100G",
+    "size": "700g",
+    "category": "eggs"
+  },
+  {
+    "id": "rice-1",
+    "name": "Essentials Long Grain Rice 1kg",
+    "barcode": "9300633350079",
+    "brand": "Essentials",
+    "price": 1.80,
+    "cupPrice": "$0.18 / 100G",
+    "size": "1kg",
+    "category": "rice"
+  },
+  {
+    "id": "fruit-1",
+    "name": "Cavendish Bananas each",
+    "barcode": "0264011000002",
+    "brand": "Woolworths",
+    "price": 0.81,
+    "cupPrice": "$0.81 / 1EA",
+    "size": "each",
+    "category": "fruit"
+  },
+  {
+    "id": "snacks-1",
+    "name": "Woolworths Choc Chip Cookies Minis 8 pack",
+    "barcode": "9300633638030",
+    "brand": "Woolworths",
+    "price": 2.50,
+    "cupPrice": "$1.39 / 100G",
+    "size": "8 pack",
+    "category": "snacks"
+  },
+  {
+    "id": "juice-1",
+    "name": "Woolworths Lunch Box Poppers Tropical 35% Fruit Drink 250mL x 6 pack",
+    "barcode": "9300633541903",
+    "brand": "Woolworths",
+    "price": 3.70,
+    "cupPrice": "$2.47 / 1L",
+    "size": "250mL x 6 pack",
+    "category": "juice"
+  }
+]
